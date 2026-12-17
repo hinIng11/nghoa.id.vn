@@ -1,0 +1,1752 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mira.shoes | Giày Bệt Nữ Thời Trang — Hà Nội</title>
+
+    <!-- Google Fonts: Playfair Display & Be Vietnam Pro -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF8F5',
+                        blush: {
+                            light: '#F6E6E8',
+                            DEFAULT: '#E8C5CC',
+                            dark: '#D49EA9'
+                        },
+                        charcoal: {
+                            DEFAULT: '#2B2523',
+                            light: '#5C524E',
+                            muted: '#8C817C'
+                        },
+                        beige: {
+                            light: '#F2ECE4',
+                            DEFAULT: '#EAE2D7',
+                            dark: '#D8CCBD'
+                        },
+                        sage: {
+                            light: '#E6EFE9',
+                            DEFAULT: '#4A6B56'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -10px rgba(43, 37, 35, 0.08)',
+                        'card': '0 4px 20px -2px rgba(43, 37, 35, 0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D8CCBD;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #E8C5CC;
+        }
+
+        /* Hide scrollbar for horizontal pill filters */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Subtle animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+
+        @keyframes slideInRight {
+            from { transform: translateX(100%); }
+            to { transform: translateX(0); }
+        }
+        .animate-slide-in-right {
+            animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Custom Logo Frame styling */
+        .mira-logo-box {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 1.5px solid #2B2523;
+            padding: 3px 16px 5px 16px;
+            letter-spacing: 0.22em;
+            line-height: 1;
+        }
+        .mira-logo-sub {
+            position: absolute;
+            bottom: -6px;
+            right: 6px;
+            background-color: #FAF8F5;
+            padding: 0 4px;
+            font-size: 9px;
+            letter-spacing: 0.08em;
+            font-style: italic;
+            font-family: 'Playfair Display', serif;
+            color: #5C524E;
+        }
+        .mira-logo-sub-white {
+            background-color: #FFFFFF;
+        }
+    </style>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased selection:bg-blush-light selection:text-charcoal overflow-x-hidden">
+
+    <!-- ==================== 1. TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="bg-charcoal text-cream text-xs sm:text-[13px] py-2.5 px-4 text-center tracking-wide">
+        <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 flex-wrap">
+            <span>🎀 <strong>GIÀY BỆT</strong> | Hàng sẵn &amp; Order (10–15 ngày)</span>
+            <span class="hidden sm:inline text-blush">•</span>
+            <span>Ship COD toàn quốc</span>
+            <span class="hidden md:inline text-blush">•</span>
+            <span class="hidden md:inline">Ảnh tự chụp 100%</span>
+            <span class="text-blush">•</span>
+            <span class="text-blush-light font-medium">Freeship đơn từ 500K</span>
+        </div>
+    </div>
+
+    <!-- ==================== 2. STICKY HEADER ==================== -->
+    <header id="main-header" class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-beige transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center lg:hidden">
+                    <button id="mobile-menu-btn" class="p-2 -ml-2 text-charcoal hover:text-blush-dark transition-colors rounded-xl" aria-label="Mở menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+
+                <!-- Brand Logo (MIRA framed style) -->
+                <a href="#home" class="flex items-center group" aria-label="Mira.shoes Trang chủ">
+                    <div class="mira-logo-box transition-transform duration-300 group-hover:scale-[1.02]">
+                        <span class="font-serif text-lg sm:text-xl font-medium text-charcoal tracking-[0.22em]">MIRA</span>
+                        <span class="mira-logo-sub">shoes</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8 text-sm font-medium text-charcoal-light">
+                    <a href="#home" class="hover:text-charcoal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1.5px] after:bg-blush-dark hover:after:w-full after:transition-all">Trang chủ</a>
+                    <a href="#catalog" onclick="setFilterAndScroll('all')" class="hover:text-charcoal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1.5px] after:bg-blush-dark hover:after:w-full after:transition-all">Bộ sưu tập</a>
+                    <a href="#catalog" onclick="setFilterAndScroll('available')" class="hover:text-charcoal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1.5px] after:bg-blush-dark hover:after:w-full after:transition-all">Hàng sẵn</a>
+                    <a href="#catalog" onclick="setFilterAndScroll('order')" class="hover:text-charcoal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1.5px] after:bg-blush-dark hover:after:w-full after:transition-all">Order</a>
+                    <button onclick="openSizeModal()" class="hover:text-charcoal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1.5px] after:bg-blush-dark hover:after:w-full after:transition-all">Bảng size</button>
+                    <a href="#policies" class="hover:text-charcoal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1.5px] after:bg-blush-dark hover:after:w-full after:transition-all">Chính sách</a>
+                </nav>
+
+                <!-- Action Icons -->
+                <div class="flex items-center space-x-1 sm:space-x-3">
+                    <!-- Quick Search Trigger -->
+                    <button onclick="toggleSearchOverlay()" class="p-2.5 text-charcoal hover:bg-blush-light/60 rounded-full transition-colors" aria-label="Tìm kiếm">
+                        <i data-lucide="search" class="w-5 h-5"></i>
+                    </button>
+
+                    <!-- Wishlist Trigger -->
+                    <button onclick="openWishlistDrawer()" class="p-2.5 text-charcoal hover:bg-blush-light/60 rounded-full transition-colors relative" aria-label="Danh sách yêu thích">
+                        <i data-lucide="heart" class="w-5 h-5"></i>
+                        <span id="wishlist-badge" class="hidden absolute top-1 right-1 bg-blush-dark text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </button>
+
+                    <!-- Cart Trigger -->
+                    <button onclick="openCartDrawer()" class="p-2.5 text-charcoal hover:bg-blush-light/60 rounded-full transition-colors relative flex items-center gap-1.5" aria-label="Giỏ hàng">
+                        <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                        <span id="cart-badge" class="hidden absolute top-1 right-1 bg-charcoal text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Search Slide-down Bar -->
+        <div id="search-overlay" class="hidden border-t border-beige bg-white/95 backdrop-blur-md px-4 py-4 shadow-soft animate-fade-in">
+            <div class="max-w-3xl mx-auto relative flex items-center">
+                <i data-lucide="search" class="w-5 h-5 text-charcoal-muted absolute left-4"></i>
+                <input type="text" id="header-search-input" placeholder="Tìm kiếm giày bệt nơ lụa, chấm bi, mary jane, màu kem..." class="w-full pl-12 pr-12 py-3 bg-cream border border-beige rounded-full text-sm focus:outline-none focus:border-blush-dark transition-colors">
+                <button onclick="toggleSearchOverlay()" class="absolute right-3 p-1.5 text-charcoal-muted hover:text-charcoal rounded-full">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu-drawer" class="fixed inset-0 z-50 hidden">
+        <div class="absolute inset-0 bg-charcoal/40 backdrop-blur-xs" onclick="closeMobileMenu()"></div>
+        <div class="relative w-72 max-w-[80vw] h-full bg-cream shadow-2xl flex flex-col p-6">
+            <div class="flex items-center justify-between pb-6 border-b border-beige">
+                <div class="mira-logo-box">
+                    <span class="font-serif text-lg font-medium text-charcoal tracking-[0.22em]">MIRA</span>
+                    <span class="mira-logo-sub">shoes</span>
+                </div>
+                <button onclick="closeMobileMenu()" class="p-2 text-charcoal-light hover:text-charcoal rounded-full bg-white border border-beige">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <nav class="flex flex-col space-y-4 py-6 text-base font-medium text-charcoal">
+                <a href="#home" onclick="closeMobileMenu()" class="py-2 hover:text-blush-dark transition-colors flex items-center justify-between">Trang chủ <i data-lucide="chevron-right" class="w-4 h-4 text-charcoal-muted"></i></a>
+                <a href="#catalog" onclick="setFilterAndScroll('all'); closeMobileMenu()" class="py-2 hover:text-blush-dark transition-colors flex items-center justify-between">Bộ sưu tập <i data-lucide="chevron-right" class="w-4 h-4 text-charcoal-muted"></i></a>
+                <a href="#catalog" onclick="setFilterAndScroll('available'); closeMobileMenu()" class="py-2 hover:text-blush-dark transition-colors flex items-center justify-between">Hàng có sẵn <span class="text-xs px-2 py-0.5 rounded-full bg-sage-light text-sage">Giao ngay</span></a>
+                <a href="#catalog" onclick="setFilterAndScroll('order'); closeMobileMenu()" class="py-2 hover:text-blush-dark transition-colors flex items-center justify-between">Hàng Order <span class="text-xs px-2 py-0.5 rounded-full bg-blush-light text-charcoal">10-15 ngày</span></a>
+                <button onclick="openSizeModal(); closeMobileMenu()" class="py-2 text-left hover:text-blush-dark transition-colors flex items-center justify-between">Bảng size thông minh <i data-lucide="ruler" class="w-4 h-4 text-charcoal-muted"></i></button>
+                <a href="#policies" onclick="closeMobileMenu()" class="py-2 hover:text-blush-dark transition-colors flex items-center justify-between">Chính sách shop <i data-lucide="chevron-right" class="w-4 h-4 text-charcoal-muted"></i></a>
+            </nav>
+            <div class="mt-auto pt-6 border-t border-beige space-y-3 text-sm text-charcoal-light">
+                <p class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-blush-dark"></i> Hà Nội, 13022</p>
+                <a href="tel:0783229966" class="flex items-center gap-2 hover:text-charcoal"><i data-lucide="phone" class="w-4 h-4 text-blush-dark"></i> 078 322 9966</a>
+                <div class="flex gap-3 pt-2">
+                    <a href="https://instagram.com/mira.ashoes" target="_blank" class="flex-1 py-2 text-center bg-white border border-beige rounded-xl text-xs font-medium hover:border-blush-dark transition-colors">Instagram</a>
+                    <a href="https://facebook.com" target="_blank" class="flex-1 py-2 text-center bg-white border border-beige rounded-xl text-xs font-medium hover:border-blush-dark transition-colors">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 3. HERO SECTION ==================== -->
+    <section id="home" class="relative overflow-hidden pt-8 pb-16 sm:pt-14 sm:pb-24 lg:pt-16 lg:pb-28">
+        <!-- Soft decorative pastel blobs -->
+        <div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[500px] h-[500px] bg-blush-light/60 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-[400px] h-[400px] bg-beige/70 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-6 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blush-light/80 border border-blush/50 text-charcoal text-xs sm:text-sm font-medium">
+                        <span>🎀</span>
+                        <span>Bộ sưu tập Giày Bệt Nàng Thơ 2026</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[54px] font-medium text-charcoal leading-[1.18] tracking-tight">
+                        Nhẹ nhàng từng bước chân, <span class="italic text-blush-dark font-normal">dịu dàng</span> chuẩn gu nàng
+                    </h1>
+
+                    <p class="text-charcoal-light text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        Chuyên giày bệt nữ phong cách tiểu thư, ảnh tự chụp 100% tại Hà Nội. Có sẵn &amp; nhận order 10–15 ngày, ship COD toàn quốc.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#catalog" class="w-full sm:w-auto px-8 py-4 bg-charcoal text-cream rounded-full font-medium text-sm tracking-wide hover:bg-charcoal-light transition-all shadow-soft flex items-center justify-center gap-2 group">
+                            <span>Mua sắm ngay</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                        <button onclick="openSizeModal()" class="w-full sm:w-auto px-7 py-4 bg-white text-charcoal border border-beige-dark rounded-full font-medium text-sm tracking-wide hover:bg-blush-light/50 hover:border-blush-dark transition-all flex items-center justify-center gap-2">
+                            <i data-lucide="ruler" class="w-4 h-4 text-blush-dark"></i>
+                            <span>Tính size giày chuẩn</span>
+                        </button>
+                    </div>
+
+                    <!-- Mini Social Proof -->
+                    <div class="pt-4 flex items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-charcoal-muted">
+                        <div class="flex items-center gap-1.5">
+                            <i data-lucide="camera" class="w-4 h-4 text-blush-dark"></i>
+                            <span>Ảnh thật 100%</span>
+                        </div>
+                        <div class="w-1 h-1 rounded-full bg-beige-dark"></div>
+                        <div class="flex items-center gap-1.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-blush-dark"></i>
+                            <span>Hà Nội • COD Toàn quốc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Editorial Collage -->
+                <div class="lg:col-span-6 relative">
+                    <div class="grid grid-cols-12 gap-4 items-center">
+                        <!-- Main Editorial Photo -->
+                        <div class="col-span-7 relative">
+                            <div class="aspect-[3/4] rounded-[2rem] overflow-hidden shadow-soft border-4 border-white bg-beige-light">
+                                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=85" 
+                                     alt="Giày bệt nữ Mira.shoes phong cách Coquette" 
+                                     onerror="this.src='https://placehold.co/600x800/F6E6E8/2B2523?text=Mira.shoes+Coquette'"
+                                     class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                            </div>
+                            <!-- Floating Badge 1: 100% Ảnh Tự Chụp -->
+                            <div class="absolute -bottom-4 -left-2 sm:-left-6 bg-white/95 backdrop-blur-sm px-4 py-2.5 rounded-2xl shadow-soft border border-beige flex items-center gap-2.5">
+                                <div class="w-8 h-8 rounded-full bg-blush-light flex items-center justify-center text-charcoal">
+                                    <i data-lucide="camera" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold text-charcoal">100% Ảnh Tự Chụp</p>
+                                    <p class="text-[11px] text-charcoal-muted">Chuẩn form, đúng màu</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Secondary Stacked Photos -->
+                        <div class="col-span-5 space-y-4">
+                            <div class="aspect-square rounded-[1.75rem] overflow-hidden shadow-soft border-4 border-white bg-blush-light/40 relative">
+                                <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=600&q=85" 
+                                     alt="Giày bệt tiểu thư Mira.shoes" 
+                                     onerror="this.src='https://placehold.co/500x500/EAE2D7/2B2523?text=Balletcore+2026'"
+                                     class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                            </div>
+                            
+                            <!-- Floating Badge 2: 5.0 Rating Card -->
+                            <div class="bg-white/95 backdrop-blur-sm p-4 rounded-[1.5rem] shadow-soft border border-beige">
+                                <div class="flex items-center gap-1 text-amber-400 mb-1">
+                                    <span class="text-sm">★★★★★</span>
+                                    <span class="text-xs font-bold text-charcoal ml-1">5.0</span>
+                                </div>
+                                <p class="font-serif italic text-sm text-charcoal">"Đôi giày êm chân, nơ xinh xỉu luôn shop ơi!"</p>
+                                <p class="text-[11px] text-charcoal-muted mt-1.5">— Khách yêu @mira.ashoes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. SERVICE PROMISES (4 COLUMNS) ==================== -->
+    <section class="py-10 bg-white border-y border-beige">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-blush-light/70 flex items-center justify-center shrink-0 text-charcoal">
+                        <i data-lucide="camera" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-sm text-charcoal">Ảnh tự chụp 100%</h3>
+                        <p class="text-xs text-charcoal-muted mt-1 leading-relaxed">Hình ảnh chân thực tại studio Mira.shoes</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-beige-light flex items-center justify-center shrink-0 text-charcoal">
+                        <i data-lucide="truck" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-sm text-charcoal">Ship COD toàn quốc</h3>
+                        <p class="text-xs text-charcoal-muted mt-1 leading-relaxed">Kiểm tra hàng thoải mái trước khi thanh toán</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-blush-light/70 flex items-center justify-center shrink-0 text-charcoal">
+                        <i data-lucide="sparkles" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-sm text-charcoal">Hàng sẵn &amp; Order</h3>
+                        <p class="text-xs text-charcoal-muted mt-1 leading-relaxed">Có sẵn giao nhanh &amp; nhận order 10–15 ngày</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-beige-light flex items-center justify-center shrink-0 text-charcoal">
+                        <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-sm text-charcoal">Đổi size dễ dàng</h3>
+                        <p class="text-xs text-charcoal-muted mt-1 leading-relaxed">Hỗ trợ đổi size linh hoạt trong 3 ngày</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. PRODUCT CATALOG ==================== -->
+    <section id="catalog" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+                <span class="text-xs font-semibold uppercase tracking-[0.2em] text-blush-dark">Mira Collection</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-medium text-charcoal mt-2">Bộ Sưu Tập Giày Bệt</h2>
+                <p class="text-sm sm:text-base text-charcoal-light mt-3">Thiết kế tinh tế, đế mềm êm ái nâng niu đôi chân nàng trong mọi khoảnh khắc.</p>
+            </div>
+
+            <!-- Filter Tabs & Search/Sort Controls -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
+                
+                <!-- Category Filter Pills -->
+                <div id="filter-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-charcoal text-cream">Tất cả</button>
+                    <button data-filter="available" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-white text-charcoal-light border border-beige hover:border-blush-dark">Hàng có sẵn</button>
+                    <button data-filter="order" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-white text-charcoal-light border border-beige hover:border-blush-dark">Hàng Order (10–15 ngày)</button>
+                    <button data-filter="bow" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-white text-charcoal-light border border-beige hover:border-blush-dark">Nơ tiểu thư</button>
+                    <button data-filter="polka" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-white text-charcoal-light border border-beige hover:border-blush-dark">Chấm bi</button>
+                    <button data-filter="mesh" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-white text-charcoal-light border border-beige hover:border-blush-dark">Lưới / Đính đá</button>
+                </div>
+
+                <!-- Search & Sort -->
+                <div class="flex items-center gap-3">
+                    <div class="relative flex-1 sm:w-56">
+                        <i data-lucide="search" class="w-4 h-4 text-charcoal-muted absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input type="text" id="catalog-search" placeholder="Tìm tên, màu sắc..." class="w-full pl-9 pr-3 py-2 bg-white border border-beige rounded-full text-xs sm:text-sm focus:outline-none focus:border-blush-dark transition-colors">
+                    </div>
+
+                    <select id="catalog-sort" class="px-4 py-2 bg-white border border-beige rounded-full text-xs sm:text-sm text-charcoal focus:outline-none focus:border-blush-dark cursor-pointer">
+                        <option value="newest">Mới nhất</option>
+                        <option value="bestseller">Bán chạy</option>
+                        <option value="price-asc">Giá: Thấp → Cao</option>
+                        <option value="price-desc">Giá: Cao → Thấp</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-7">
+                <!-- Products rendered dynamically via JS -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-catalog" class="hidden text-center py-16">
+                <div class="w-16 h-16 mx-auto rounded-full bg-blush-light/60 flex items-center justify-center mb-4">
+                    <i data-lucide="search-x" class="w-7 h-7 text-charcoal-light"></i>
+                </div>
+                <p class="font-serif text-xl text-charcoal">Không tìm thấy mẫu giày phù hợp</p>
+                <p class="text-sm text-charcoal-muted mt-1">Nàng thử tìm bằng từ khóa khác hoặc xem tất cả bộ sưu tập nhé!</p>
+                <button onclick="resetFilters()" class="mt-4 px-6 py-2.5 bg-charcoal text-cream text-xs font-medium rounded-full hover:bg-charcoal-light transition-colors">Xem tất cả sản phẩm</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 10. SHOP POLICIES SECTION ==================== -->
+    <section id="policies" class="py-16 sm:py-20 bg-white border-y border-beige">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-xl mx-auto mb-12">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blush-light/80 text-charcoal text-xs font-medium mb-3">🎀 Tin nổi bật</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-medium text-charcoal">Nội Quy Đặt Hàng &amp; Đổi Trả</h2>
+                <p class="text-sm text-charcoal-light mt-2">Để trải nghiệm mua sắm tại Mira.shoes luôn trọn vẹn, nàng xem qua chính sách nhỏ của tụi mình nhé.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Policy 1 -->
+                <div class="bg-cream p-6 sm:p-7 rounded-3xl border border-beige hover:border-blush-dark transition-colors">
+                    <div class="w-11 h-11 rounded-2xl bg-blush-light flex items-center justify-center text-charcoal mb-4">
+                        <i data-lucide="clock" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mb-2.5">Hàng Sẵn &amp; Order</h3>
+                    <ul class="space-y-2 text-xs sm:text-sm text-charcoal-light leading-relaxed">
+                        <li>• <strong>Hàng có sẵn:</strong> Đóng gói &amp; giao ngay trong 24h từ Hà Nội.</li>
+                        <li>• <strong>Hàng Order:</strong> Về sau <strong>10–15 ngày</strong> (có thể sớm hơn).</li>
+                        <li>• Với đơn order, nàng vui lòng <strong>không hủy ngang</strong> sau khi shop đã chốt đơn nhé!</li>
+                    </ul>
+                </div>
+
+                <!-- Policy 2 -->
+                <div class="bg-cream p-6 sm:p-7 rounded-3xl border border-beige hover:border-blush-dark transition-colors">
+                    <div class="w-11 h-11 rounded-2xl bg-beige flex items-center justify-center text-charcoal mb-4">
+                        <i data-lucide="package-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mb-2.5">Vận Chuyển &amp; Ship COD</h3>
+                    <ul class="space-y-2 text-xs sm:text-sm text-charcoal-light leading-relaxed">
+                        <li>• Giao hàng <strong>Ship COD toàn quốc</strong> từ Hà Nội.</li>
+                        <li>• Nội thành Hà Nội nhận trong 1–2 ngày (có ship hỏa tốc).</li>
+                        <li>• <strong>Freeship</strong> cho mọi đơn hàng từ <strong>500.000đ</strong> (hoặc nhập mã <code class="bg-white px-1.5 py-0.5 rounded border border-beige text-charcoal font-semibold">FREESHIP</code>).</li>
+                    </ul>
+                </div>
+
+                <!-- Policy 3 -->
+                <div class="bg-cream p-6 sm:p-7 rounded-3xl border border-beige hover:border-blush-dark transition-colors">
+                    <div class="w-11 h-11 rounded-2xl bg-blush-light flex items-center justify-center text-charcoal mb-4">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-lg font-semibold text-charcoal mb-2.5">Chính Sách Đổi Size</h3>
+                    <ul class="space-y-2 text-xs sm:text-sm text-charcoal-light leading-relaxed">
+                        <li>• Hỗ trợ đổi size trong vòng <strong>3 ngày</strong> kể từ khi nhận hàng.</li>
+                        <li>• Giày còn nguyên vẹn, chưa qua sử dụng ngoài trời, đủ hộp/tag.</li>
+                        <li>• Nàng nhớ quay <strong>video khui hàng</strong> để shop hỗ trợ nhanh nhất nếu có lỗi sản xuất.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 11. LOOKBOOK & SOCIAL CONNECT ==================== -->
+    <section class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-[0.2em] text-blush-dark">Community &amp; Lookbook</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-medium text-charcoal mt-1.5">Góc Nàng Thơ <span class="italic font-normal">@mira.ashoes</span></h2>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="https://instagram.com/mira.ashoes" target="_blank" class="px-5 py-2.5 bg-charcoal text-cream rounded-full text-xs sm:text-sm font-medium hover:bg-charcoal-light transition-colors inline-flex items-center gap-2">
+                        <i data-lucide="instagram" class="w-4 h-4"></i>
+                        <span>Follow @mira.ashoes</span>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" class="px-5 py-2.5 bg-white text-charcoal border border-beige-dark rounded-full text-xs sm:text-sm font-medium hover:border-blush-dark transition-colors inline-flex items-center gap-2">
+                        <i data-lucide="facebook" class="w-4 h-4"></i>
+                        <span>Mira.shoes</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Instagram Feed Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+                <a href="https://instagram.com/mira.ashoes" target="_blank" class="group relative aspect-square rounded-2xl overflow-hidden bg-beige-light">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=500&q=80" onerror="this.src='https://placehold.co/400x400/F6E6E8/2B2523?text=@mira.ashoes'" alt="Lookbook 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-6 h-6"></i>
+                    </div>
+                </a>
+                <a href="https://instagram.com/mira.ashoes" target="_blank" class="group relative aspect-square rounded-2xl overflow-hidden bg-beige-light">
+                    <img src="https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=500&q=80" onerror="this.src='https://placehold.co/400x400/EAE2D7/2B2523?text=Mira.shoes'" alt="Lookbook 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-6 h-6"></i>
+                    </div>
+                </a>
+                <a href="https://instagram.com/mira.ashoes" target="_blank" class="group relative aspect-square rounded-2xl overflow-hidden bg-beige-light">
+                    <img src="https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?auto=format&fit=crop&w=500&q=80" onerror="this.src='https://placehold.co/400x400/F6E6E8/2B2523?text=Coquette'" alt="Lookbook 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-6 h-6"></i>
+                    </div>
+                </a>
+                <a href="https://instagram.com/mira.ashoes" target="_blank" class="group relative aspect-square rounded-2xl overflow-hidden bg-beige-light">
+                    <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=500&q=80" onerror="this.src='https://placehold.co/400x400/EAE2D7/2B2523?text=Balletcore'" alt="Lookbook 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-6 h-6"></i>
+                    </div>
+                </a>
+                <a href="https://instagram.com/mira.ashoes" target="_blank" class="group relative aspect-square rounded-2xl overflow-hidden bg-beige-light col-span-2 sm:col-span-1">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=500&q=80" onerror="this.src='https://placehold.co/400x400/F6E6E8/2B2523?text=New+Arrivals'" alt="Lookbook 5" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                        <i data-lucide="instagram" class="w-6 h-6"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 12. FOOTER ==================== -->
+    <footer class="bg-white border-t border-beige pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-beige">
+                
+                <!-- Brand Info -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="mira-logo-box">
+                        <span class="font-serif text-xl font-medium text-charcoal tracking-[0.22em]">MIRA</span>
+                        <span class="mira-logo-sub mira-logo-sub-white">shoes</span>
+                    </div>
+                    <p class="text-sm text-charcoal-light leading-relaxed max-w-sm">
+                        🎀 GIÀY BỆT | Mira.shoes — Chuyên giày bệt nữ tiểu thư, phong cách Coquette &amp; Balletcore tối giản. Ảnh tự chụp 100%, nâng niu từng bước chân nàng.
+                    </p>
+                    <div class="space-y-2 text-sm text-charcoal-light pt-1">
+                        <p class="flex items-center gap-2.5"><i data-lucide="map-pin" class="w-4 h-4 text-blush-dark"></i> Hà Nội, 13022</p>
+                        <p class="flex items-center gap-2.5"><i data-lucide="phone" class="w-4 h-4 text-blush-dark"></i> <a href="tel:0783229966" class="hover:text-charcoal font-medium">078 322 9966</a></p>
+                        <p class="flex items-center gap-2.5"><i data-lucide="instagram" class="w-4 h-4 text-blush-dark"></i> <a href="https://instagram.com/mira.ashoes" target="_blank" class="hover:text-charcoal">@mira.ashoes</a></p>
+                        <p class="flex items-center gap-2.5"><i data-lucide="facebook" class="w-4 h-4 text-blush-dark"></i> <a href="https://facebook.com" target="_blank" class="hover:text-charcoal">Mira.shoes</a></p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="font-serif text-base font-semibold text-charcoal">Mua sắm</h4>
+                    <ul class="space-y-2.5 text-sm text-charcoal-light">
+                        <li><a href="#catalog" onclick="setFilterAndScroll('all')" class="hover:text-charcoal transition-colors">Tất cả sản phẩm</a></li>
+                        <li><a href="#catalog" onclick="setFilterAndScroll('available')" class="hover:text-charcoal transition-colors">Hàng có sẵn</a></li>
+                        <li><a href="#catalog" onclick="setFilterAndScroll('order')" class="hover:text-charcoal transition-colors">Hàng Order (10–15 ngày)</a></li>
+                        <li><button onclick="openSizeModal()" class="hover:text-charcoal transition-colors">Tính size giày thông minh</button></li>
+                    </ul>
+                </div>
+
+                <!-- Support & Promo -->
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="font-serif text-base font-semibold text-charcoal">Ưu đãi cho nàng mới</h4>
+                    <p class="text-sm text-charcoal-light">Sử dụng mã <strong class="text-charcoal bg-blush-light px-2 py-0.5 rounded">MIRA10</strong> để giảm ngay 10% hoặc <strong class="text-charcoal bg-beige px-2 py-0.5 rounded">FREESHIP</strong> miễn phí vận chuyển tại bước giỏ hàng.</p>
+                    <div class="flex gap-2 pt-1">
+                        <a href="https://m.me/" target="_blank" class="flex-1 py-2.5 px-4 bg-blush-light text-charcoal rounded-xl text-xs sm:text-sm font-medium text-center hover:bg-blush transition-colors">Inbox tư vấn ngay</a>
+                        <a href="tel:0783229966" class="py-2.5 px-4 bg-cream border border-beige text-charcoal rounded-xl text-xs sm:text-sm font-medium text-center hover:border-blush-dark transition-colors">Gọi shop</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-charcoal-muted">
+                <p>© 2026 Mira.shoes — Hà Nội. All rights reserved.</p>
+                <p>Thiết kế với 🎀 dành riêng cho các nàng thơ.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING ACTION BUTTONS ==================== -->
+    <div class="fixed bottom-5 right-5 z-30 flex flex-col items-end gap-2.5">
+        <!-- Back to top -->
+        <button id="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="hidden w-11 h-11 rounded-full bg-white text-charcoal border border-beige shadow-soft hover:bg-blush-light transition-all flex items-center justify-center" aria-label="Lên đầu trang">
+            <i data-lucide="arrow-up" class="w-5 h-5"></i>
+        </button>
+
+        <!-- Call Button -->
+        <a href="tel:0783229966" class="w-11 h-11 rounded-full bg-white text-charcoal border border-beige shadow-soft hover:bg-blush-light transition-all flex items-center justify-center" title="Gọi 078 322 9966">
+            <i data-lucide="phone-call" class="w-5 h-5 text-blush-dark"></i>
+        </a>
+
+        <!-- Messenger Button -->
+        <a href="https://m.me/" target="_blank" class="flex items-center gap-2 px-4 py-3 rounded-full bg-charcoal text-cream shadow-lg hover:bg-charcoal-light transition-all text-xs font-medium">
+            <i data-lucide="message-circle" class="w-4 h-4 text-blush"></i>
+            <span class="hidden sm:inline">Nhắn Mira.shoes</span>
+        </a>
+    </div>
+
+    <!-- ==================== 6. QUICK VIEW PRODUCT MODAL ==================== -->
+    <div id="quick-view-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+        <div class="absolute inset-0 bg-charcoal/50 backdrop-blur-xs" onclick="closeQuickView()"></div>
+        <div class="relative bg-white w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-[2rem] shadow-2xl border border-beige animate-fade-in">
+            <button onclick="closeQuickView()" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 border border-beige flex items-center justify-center text-charcoal hover:bg-blush-light transition-colors">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div id="qv-content" class="grid grid-cols-1 md:grid-cols-2">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 7. SMART SIZE CALCULATOR MODAL ==================== -->
+    <div id="size-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+        <div class="absolute inset-0 bg-charcoal/50 backdrop-blur-xs" onclick="closeSizeModal()"></div>
+        <div class="relative bg-white w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-[2rem] shadow-2xl border border-beige p-6 sm:p-8 animate-fade-in">
+            <button onclick="closeSizeModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream border border-beige flex items-center justify-center text-charcoal hover:bg-blush-light transition-colors">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="mb-6">
+                <span class="text-xs font-semibold uppercase tracking-widest text-blush-dark">Smart Size Guide</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal mt-1">Tính Size Giày Chuẩn</h3>
+                <p class="text-xs sm:text-sm text-charcoal-light mt-1">Đo chiều dài từ gót chân đến đầu ngón chân dài nhất (cm) để nhận gợi ý chuẩn nhất.</p>
+            </div>
+
+            <!-- Interactive Calculator -->
+            <div class="bg-cream p-5 rounded-2xl border border-beige space-y-4 mb-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-charcoal mb-1.5">Chiều dài bàn chân (cm)</label>
+                        <input type="number" id="foot-length-input" step="0.1" min="20" max="27" placeholder="VD: 23.2" class="w-full px-4 py-2.5 bg-white border border-beige rounded-xl text-sm focus:outline-none focus:border-blush-dark">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-charcoal mb-1.5">Dáng bàn chân của nàng</label>
+                        <select id="foot-shape-input" class="w-full px-4 py-2.5 bg-white border border-beige rounded-xl text-sm focus:outline-none focus:border-blush-dark">
+                            <option value="slim">Chân thon, mỏng</option>
+                            <option value="normal" selected>Bình thường</option>
+                            <option value="wide">Chân bè / Mu bàn chân dày</option>
+                        </select>
+                    </div>
+                </div>
+                <button onclick="calculateShoeSize()" class="w-full py-3 bg-charcoal text-cream rounded-xl text-sm font-medium hover:bg-charcoal-light transition-colors">
+                    Gợi ý size cho mình
+                </button>
+
+                <!-- Result Box -->
+                <div id="size-result" class="hidden p-4 rounded-xl bg-blush-light/70 border border-blush text-center animate-fade-in">
+                    <p class="text-xs text-charcoal-light">Size gợi ý chuẩn nhất cho nàng:</p>
+                    <p id="size-result-number" class="font-serif text-3xl font-bold text-charcoal my-1">Size 37</p>
+                    <p id="size-result-advice" class="text-xs text-charcoal-light"></p>
+                </div>
+            </div>
+
+            <!-- Reference Table -->
+            <h4 class="font-semibold text-sm text-charcoal mb-3">Bảng quy đổi tiêu chuẩn Mira.shoes</h4>
+            <div class="overflow-hidden rounded-2xl border border-beige">
+                <table class="w-full text-xs sm:text-sm text-left">
+                    <thead class="bg-beige-light text-charcoal font-semibold">
+                        <tr>
+                            <th class="py-2.5 px-4">Size EU</th>
+                            <th class="py-2.5 px-4">Chiều dài chân (cm)</th>
+                            <th class="py-2.5 px-4">Ghi chú</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-beige text-charcoal-light bg-white">
+                        <tr><td class="py-2.5 px-4 font-semibold text-charcoal">35</td><td class="py-2.5 px-4">22.0 – 22.5 cm</td><td class="py-2.5 px-4">Chân nhỏ xinh</td></tr>
+                        <tr><td class="py-2.5 px-4 font-semibold text-charcoal">36</td><td class="py-2.5 px-4">22.6 – 23.0 cm</td><td class="py-2.5 px-4">Phổ biến</td></tr>
+                        <tr><td class="py-2.5 px-4 font-semibold text-charcoal">37</td><td class="py-2.5 px-4">23.1 – 23.5 cm</td><td class="py-2.5 px-4">Phổ biến nhất</td></tr>
+                        <tr><td class="py-2.5 px-4 font-semibold text-charcoal">38</td><td class="py-2.5 px-4">23.6 – 24.0 cm</td><td class="py-2.5 px-4">Form chuẩn</td></tr>
+                        <tr><td class="py-2.5 px-4 font-semibold text-charcoal">39</td><td class="py-2.5 px-4">24.1 – 24.5 cm</td><td class="py-2.5 px-4">Thoải mái</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 8. SLIDE-OVER CART DRAWER ==================== -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <div class="absolute inset-0 bg-charcoal/40 backdrop-blur-xs" onclick="closeCartDrawer()"></div>
+        <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col animate-slide-in-right">
+            
+            <!-- Cart Header -->
+            <div class="px-6 py-5 border-b border-beige flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <h3 class="font-serif text-xl font-medium text-charcoal">Giỏ hàng của nàng</h3>
+                    <span id="cart-drawer-count" class="text-xs px-2 py-0.5 rounded-full bg-blush-light text-charcoal font-semibold">0</span>
+                </div>
+                <button onclick="closeCartDrawer()" class="p-2 text-charcoal-light hover:text-charcoal rounded-full hover:bg-cream">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Freeship Progress Bar -->
+            <div class="px-6 py-3.5 bg-cream border-b border-beige">
+                <p id="freeship-text" class="text-xs text-charcoal mb-2 text-center">Mua thêm <strong>500.000đ</strong> để được <strong>Freeship toàn quốc</strong> 🎀</p>
+                <div class="w-full h-2 bg-beige rounded-full overflow-hidden">
+                    <div id="freeship-bar" class="h-full bg-blush-dark rounded-full transition-all duration-500" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <!-- Cart Items List -->
+            <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+                <!-- Rendered via JS -->
+            </div>
+
+            <!-- Cart Footer (Promo + Summary + Checkout CTA) -->
+            <div id="cart-footer" class="p-6 border-t border-beige bg-cream space-y-4">
+                <!-- Promo Code Input -->
+                <div class="flex gap-2">
+                    <input type="text" id="promo-input" placeholder="Nhập mã: MIRA10 hoặc FREESHIP" class="flex-1 px-3.5 py-2 bg-white border border-beige rounded-xl text-xs focus:outline-none focus:border-blush-dark uppercase">
+                    <button onclick="applyPromoCode()" class="px-4 py-2 bg-charcoal text-cream rounded-xl text-xs font-medium hover:bg-charcoal-light transition-colors">Áp dụng</button>
+                </div>
+                <div id="active-promo-tag" class="hidden items-center justify-between text-xs bg-sage-light text-sage px-3 py-1.5 rounded-lg">
+                    <span id="active-promo-text"></span>
+                    <button onclick="removePromoCode()" class="underline font-semibold ml-2">Gỡ</button>
+                </div>
+
+                <!-- Totals -->
+                <div class="space-y-1.5 text-sm">
+                    <div class="flex justify-between text-charcoal-light">
+                        <span>Tạm tính</span>
+                        <span id="cart-subtotal">0đ</span>
+                    </div>
+                    <div id="cart-discount-row" class="hidden justify-between text-sage">
+                        <span>Giảm giá</span>
+                        <span id="cart-discount">-0đ</span>
+                    </div>
+                    <div class="flex justify-between text-charcoal-light">
+                        <span>Phí vận chuyển</span>
+                        <span id="cart-shipping">30.000đ</span>
+                    </div>
+                    <div class="flex justify-between font-semibold text-base text-charcoal pt-2 border-t border-beige">
+                        <span>Tổng cộng</span>
+                        <span id="cart-total">0đ</span>
+                    </div>
+                </div>
+
+                <button onclick="openCheckoutModal()" class="w-full py-3.5 bg-charcoal text-cream rounded-full font-medium text-sm hover:bg-charcoal-light transition-colors shadow-soft">
+                    Tiến hành đặt hàng
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 9. SLIDE-OVER WISHLIST DRAWER ==================== -->
+    <div id="wishlist-drawer" class="fixed inset-0 z-50 hidden">
+        <div class="absolute inset-0 bg-charcoal/40 backdrop-blur-xs" onclick="closeWishlistDrawer()"></div>
+        <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col animate-slide-in-right">
+            <div class="px-6 py-5 border-b border-beige flex items-center justify-between">
+                <h3 class="font-serif text-xl font-medium text-charcoal">Yêu thích 🎀</h3>
+                <button onclick="closeWishlistDrawer()" class="p-2 text-charcoal-light hover:text-charcoal rounded-full hover:bg-cream">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div id="wishlist-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+                <!-- Rendered via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== CHECKOUT & ORDER CONFIRMATION MODAL ==================== -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+        <div class="absolute inset-0 bg-charcoal/50 backdrop-blur-xs" onclick="closeCheckoutModal()"></div>
+        <div class="relative bg-white w-full max-w-xl max-h-[92vh] overflow-y-auto rounded-[2rem] shadow-2xl border border-beige p-6 sm:p-8 animate-fade-in">
+            <button onclick="closeCheckoutModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream border border-beige flex items-center justify-center text-charcoal hover:bg-blush-light">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Step 1: Checkout Form -->
+            <div id="checkout-form-view">
+                <h3 class="font-serif text-2xl font-medium text-charcoal mb-1">Thông tin đặt hàng</h3>
+                <p class="text-xs text-charcoal-muted mb-6">Ship COD toàn quốc từ Hà Nội • Kiểm tra hàng trước khi thanh toán</p>
+
+                <form id="checkout-form" onsubmit="submitOrder(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-charcoal mb-1">Họ và tên *</label>
+                            <input type="text" id="cust-name" required placeholder="VD: Nguyễn Minh Anh" class="w-full px-4 py-2.5 bg-cream border border-beige rounded-xl text-sm focus:outline-none focus:border-blush-dark">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-charcoal mb-1">Số điện thoại *</label>
+                            <input type="tel" id="cust-phone" required placeholder="VD: 0987 654 321" class="w-full px-4 py-2.5 bg-cream border border-beige rounded-xl text-sm focus:outline-none focus:border-blush-dark">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-charcoal mb-1">Địa chỉ giao hàng chi tiết *</label>
+                        <input type="text" id="cust-address" required placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/TP" class="w-full px-4 py-2.5 bg-cream border border-beige rounded-xl text-sm focus:outline-none focus:border-blush-dark">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-charcoal mb-1">Ghi chú cho Mira.shoes (tùy chọn)</label>
+                        <textarea id="cust-note" rows="2" placeholder="VD: Giao giờ hành chính, chân mình hơi bè..." class="w-full px-4 py-2.5 bg-cream border border-beige rounded-xl text-sm focus:outline-none focus:border-blush-dark"></textarea>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-charcoal mb-2">Phương thức thanh toán</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label class="flex items-center gap-3 p-3.5 rounded-xl border border-beige bg-cream cursor-pointer has-[:checked]:border-charcoal has-[:checked]:bg-blush-light/40">
+                                <input type="radio" name="payment" value="Ship COD toàn quốc" checked class="accent-charcoal">
+                                <span class="text-xs sm:text-sm font-medium text-charcoal">Ship COD (Nhận hàng trả tiền)</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-3.5 rounded-xl border border-beige bg-cream cursor-pointer has-[:checked]:border-charcoal has-[:checked]:bg-blush-light/40">
+                                <input type="radio" name="payment" value="Chuyển khoản ngân hàng" class="accent-charcoal">
+                                <span class="text-xs sm:text-sm font-medium text-charcoal">Chuyển khoản ngân hàng</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-cream border border-beige flex items-center justify-between text-sm">
+                        <span class="text-charcoal-light">Tổng thanh toán:</span>
+                        <span id="checkout-summary-total" class="font-bold text-lg text-charcoal">0đ</span>
+                    </div>
+
+                    <button type="submit" class="w-full py-3.5 bg-charcoal text-cream rounded-full font-medium text-sm hover:bg-charcoal-light transition-colors shadow-soft">
+                        Xác nhận đặt hàng
+                    </button>
+                </form>
+            </div>
+
+            <!-- Step 2: Order Confirmation Receipt -->
+            <div id="checkout-success-view" class="hidden text-center space-y-5">
+                <div class="w-16 h-16 mx-auto rounded-full bg-sage-light text-sage flex items-center justify-center">
+                    <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+                </div>
+                <div>
+                    <p class="text-xs uppercase tracking-widest text-blush-dark font-semibold">Đặt hàng thành công</p>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal mt-1">Cảm ơn nàng đã chọn Mira!</h3>
+                    <p class="text-sm text-charcoal-light mt-1">Mã đơn hàng của nàng là: <strong id="receipt-order-id" class="text-charcoal bg-blush-light px-2.5 py-0.5 rounded-md">#MIRA-8492</strong></p>
+                </div>
+
+                <div id="receipt-details" class="text-left bg-cream p-5 rounded-2xl border border-beige text-xs sm:text-sm space-y-2 text-charcoal-light">
+                    <!-- Filled dynamically -->
+                </div>
+
+                <div class="space-y-2.5 pt-2">
+                    <button onclick="copyOrderAndOpenMessenger()" class="w-full py-3.5 px-5 bg-charcoal text-cream rounded-full font-medium text-xs sm:text-sm hover:bg-charcoal-light transition-colors flex items-center justify-center gap-2 shadow-soft">
+                        <i data-lucide="copy" class="w-4 h-4 text-blush"></i>
+                        <span>Sao chép đơn hàng &amp; Gửi qua Messenger/IG</span>
+                    </button>
+                    <button onclick="finishOrderAndClose()" class="w-full py-2.5 text-xs sm:text-sm text-charcoal-muted hover:text-charcoal font-medium">
+                        Tiếp tục mua sắm
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] pointer-events-none flex flex-col gap-2 items-center"></div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        /* =========================================================================
+         * HƯỚNG DẪN TỰ THAY ẢNH & GIÁ SẢN PHẨM CHO SHOP MIRA.SHOES:
+         * - Để thay ảnh thật của shop: thay đường dẫn trong thuộc tính `image`
+         *   (có thể dùng link ảnh up lên imgur, google drive công khai, hoặc file trong thư mục dự án VD: './images/giay-1.jpg').
+         * - Để sửa giá: thay số trong `price` (giá bán) và `originalPrice` (giá gạch ngang, để null nếu không giảm).
+         * - `status`: 'available' (Hàng sẵn) hoặc 'order' (Order 10–15 ngày).
+         * ========================================================================= */
+        const PRODUCTS = [
+            {
+                id: 1,
+                name: "Giày Bệt Chấm Bi Kem Nơ Lụa",
+                price: 295000,
+                originalPrice: 340000,
+                status: "available",
+                statusLabel: "Hàng sẵn",
+                badge: "Best Seller",
+                categories: ["available", "bow", "polka"],
+                colors: [
+                    { name: "Kem Chấm Bi", hex: "#F3EFE6" },
+                    { name: "Trắng Sữa", hex: "#FFFFFF" }
+                ],
+                sizes: [35, 36, 37, 38, 39],
+                image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80",
+                fallbackText: "Cham+Bi+Kem+No+Lua",
+                description: "Thiết kế chấm bi kem nhẹ nhàng phối nơ lụa đính hạt ngọc trai tinh tế. Đế cao su non mềm dẻo chống trượt, lót mút êm chân mang cả ngày không đau gót."
+            },
+            {
+                id: 2,
+                name: "Giày Bệt Đen Ánh Nhũ Nơ Mảnh",
+                price: 320000,
+                originalPrice: null,
+                status: "available",
+                statusLabel: "Hàng sẵn",
+                badge: null,
+                categories: ["available", "bow"],
+                colors: [
+                    { name: "Đen Ánh Nhũ", hex: "#232020" }
+                ],
+                sizes: [35, 36, 37, 38, 39],
+                image: "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=700&q=80",
+                fallbackText: "Den+Anh+Nhu+No+Manh",
+                description: "Chất liệu vải ánh nhũ đen sang trọng, bắt sáng nhẹ cực kỳ tôn da chân. Phối nơ mảnh thanh lịch, dễ dàng diện đi làm, đi học hay dự tiệc tối."
+            },
+            {
+                id: 3,
+                name: "Giày Bệt Ren Kem Tiểu Thư Nơ Xinh",
+                price: 310000,
+                originalPrice: 350000,
+                status: "order",
+                statusLabel: "Order 10–15 ngày",
+                badge: "New",
+                categories: ["order", "bow", "mesh"],
+                colors: [
+                    { name: "Ren Kem", hex: "#F7F2E8" }
+                ],
+                sizes: [35, 36, 37, 38, 39],
+                image: "https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=700&q=80",
+                fallbackText: "Ren+Kem+Tieu+Thu",
+                description: "Lớp ren kem họa tiết hoa nhí thoáng khí, form mũi tròn mềm mại chuẩn phong cách Coquette. Lót trong da mềm êm ái."
+            },
+            {
+                id: 4,
+                name: "Giày Bệt Chấm Bi Đen Nơ Ngọc Trai",
+                price: 335000,
+                originalPrice: 380000,
+                status: "available",
+                statusLabel: "Hàng sẵn",
+                badge: "Hot",
+                categories: ["available", "bow", "polka"],
+                colors: [
+                    { name: "Đen Chấm Bi", hex: "#2A2A2D" },
+                    { name: "Xanh Than", hex: "#2C3545" }
+                ],
+                sizes: [35, 36, 37, 38, 39],
+                image: "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?auto=format&fit=crop&w=700&q=80",
+                fallbackText: "Cham+Bi+Den+Ngoc+Trai",
+                description: "Mẫu best-seller nhà Mira với viền kem nổi bật trên nền chấm bi đen, điểm nhấn nơ đen đính ngọc trai sang chảnh. Form chuẩn, ôm chân gọn gàng."
+            },
+            {
+                id: 5,
+                name: "Giày Bệt Lưới Đen Phối Đá Kim Sa",
+                price: 350000,
+                originalPrice: null,
+                status: "order",
+                statusLabel: "Order 10–15 ngày",
+                badge: null,
+                categories: ["order", "mesh", "bow"],
+                colors: [
+                    { name: "Đen Kim Sa", hex: "#1A1919" }
+                ],
+                sizes: [35, 36, 37, 38, 39],
+                image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=700&q=80",
+                fallbackText: "Luoi+Den+Kim+Sa",
+                description: "Thiết kế lưới đen thoáng mát kết hợp đính đá kim sa lấp lánh đầy cuốn hút. Đế bệt 1cm chống trơn trượt, phù hợp cho những buổi hẹn hò."
+            },
+            {
+                id: 6,
+                name: "Giày Bệt Mary Jane Kem Quai Mảnh",
+                price: 340000,
+                originalPrice: 375000,
+                status: "available",
+                statusLabel: "Hàng sẵn",
+                badge: "Best Seller",
+                categories: ["available"],
+                colors: [
+                    { name: "Kem Bơ", hex: "#F2E9DC" },
+                    { name: "Đen Bóng", hex: "#222222" }
+                ],
+                sizes: [35, 36, 37, 38, 39],
+                image: "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=700&q=80",
+                fallbackText: "Mary+Jane+Kem",
+                description: "Dáng Mary Jane cổ điển với quai ngang mảnh có khóa cài tinh tế, giúp giữ chân chắc chắn khi di chuyển. Phối cực xinh cùng váy hoa hoặc quần jeans."
+            },
+            {
+                id: 7,
+                name: "Giày Bệt Satin Hồng Phấn Balletcore",
+                price: 325000,
+                originalPrice: null,
+                status: "order",
+                statusLabel: "Order 10–15 ngày",
+                badge: "Trend",
+                categories: ["order", "bow"],
+                colors: [
+                    { name: "Hồng Phấn", hex: "#F2D5DA" },
+                    { name: "Trắng Satin", hex: "#FAF8F5" }
+                ],
+                sizes: [35, 36, 37, 38, 39],
+                image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80",
+                fallbackText: "Satin+Hong+Balletcore",
+                description: "Lấy cảm hứng từ giày múa ballet với chất liệu lụa satin hồng phấn ngọt ngào, mềm mịn. Lót đệm êm ái giúp nàng tự tin dạo phố cả ngày."
+            },
+            {
+                id: 8,
+                name: "Giày Bệt Da Mềm Trắng Sữa Nơ Cổ Điển",
+                price: 285000,
+                originalPrice: 320000,
+                status: "available",
+                statusLabel: "Hàng sẵn",
+                badge: null,
+                categories: ["available", "bow"],
+                colors: [
+                    { name: "Trắng Sữa", hex: "#FCFBF9" },
+                    { name: "Be Nude", hex: "#E5D7C6" }
+                ],
+                sizes: [35, 36, 37, 38, 39],
+                image: "https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=700&q=80",
+                fallbackText: "Da+Mem+Trang+Sua",
+                description: "Chất da PU cao cấp siêu mềm, có thể gập nhẹ không gãy form. Thiết kế tối giản với chiếc nơ nhỏ xinh, là đôi giày quốc dân mọi cô gái nên có."
+            }
+        ];
+
+        // ==================== STATE MANAGEMENT ====================
+        let cart = JSON.parse(localStorage.getItem('mira_cart')) || [];
+        let wishlist = JSON.parse(localStorage.getItem('mira_wishlist')) || [];
+        let activeFilter = 'all';
+        let searchQuery = '';
+        let sortBy = 'newest';
+        let activePromo = null; // 'MIRA10' or 'FREESHIP'
+        let lastOrderCopyText = '';
+
+        // Quick View temporary state
+        let qvProduct = null;
+        let qvSelectedColor = '';
+        let qvSelectedSize = 37;
+        let qvQuantity = 1;
+
+        const FREESHIP_THRESHOLD = 500000;
+        const SHIPPING_FEE = 30000;
+
+        // ==================== UTILITY FUNCTIONS ====================
+        function formatVND(amount) {
+            return amount.toLocaleString('vi-VN') + 'đ';
+        }
+
+        function saveState() {
+            localStorage.setItem('mira_cart', JSON.stringify(cart));
+            localStorage.setItem('mira_wishlist', JSON.stringify(wishlist));
+            updateBadges();
+        }
+
+        function updateBadges() {
+            const cartCount = cart.reduce((sum, item) => sum + item.qty, 0);
+            const cartBadge = document.getElementById('cart-badge');
+            const cartDrawerCount = document.getElementById('cart-drawer-count');
+            if (cartCount > 0) {
+                cartBadge.textContent = cartCount;
+                cartBadge.classList.remove('hidden');
+            } else {
+                cartBadge.classList.add('hidden');
+            }
+            if (cartDrawerCount) cartDrawerCount.textContent = cartCount;
+
+            const wishlistBadge = document.getElementById('wishlist-badge');
+            if (wishlist.length > 0) {
+                wishlistBadge.textContent = wishlist.length;
+                wishlistBadge.classList.remove('hidden');
+            } else {
+                wishlistBadge.classList.add('hidden');
+            }
+        }
+
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'bg-charcoal text-cream px-5 py-3 rounded-full text-xs sm:text-sm font-medium shadow-lg flex items-center gap-2 animate-fade-in';
+            toast.innerHTML = `<span>🎀</span><span>${message}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateY(10px)';
+                toast.style.transition = 'all 0.3s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 2600);
+        }
+
+        // ==================== RENDER CATALOG ====================
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            const emptyState = document.getElementById('empty-catalog');
+
+            let filtered = PRODUCTS.filter(p => {
+                const matchesFilter = activeFilter === 'all' || p.categories.includes(activeFilter);
+                const q = searchQuery.trim().toLowerCase();
+                const matchesSearch = !q ||
+                    p.name.toLowerCase().includes(q) ||
+                    p.colors.some(c => c.name.toLowerCase().includes(q));
+                return matchesFilter && matchesSearch;
+            });
+
+            // Sort
+            if (sortBy === 'price-asc') {
+                filtered.sort((a, b) => a.price - b.price);
+            } else if (sortBy === 'price-desc') {
+                filtered.sort((a, b) => b.price - a.price);
+            } else if (sortBy === 'bestseller') {
+                filtered.sort((a, b) => (b.badge === 'Best Seller' || b.badge === 'Hot' ? 1 : 0) - (a.badge === 'Best Seller' || a.badge === 'Hot' ? 1 : 0));
+            }
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(product => {
+                const isWishlisted = wishlist.includes(product.id);
+                const statusClass = product.status === 'available'
+                    ? 'bg-sage-light text-sage'
+                    : 'bg-blush-light text-charcoal';
+
+                return `
+                    <div class="group bg-white rounded-3xl border border-beige/80 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+                        <!-- Image Area -->
+                        <div class="relative aspect-[4/5] bg-beige-light overflow-hidden cursor-pointer" onclick="openQuickView(${product.id})">
+                            <img src="${product.image}" 
+                                 alt="${product.name}"
+                                 onerror="this.src='https://placehold.co/500x625/F6E6E8/2B2523?text=${product.fallbackText}'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            
+                            <!-- Top Badges -->
+                            <div class="absolute top-3 left-3 flex flex-col gap-1.5">
+                                <span class="px-2.5 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold ${statusClass} shadow-xs">
+                                    ${product.statusLabel}
+                                </span>
+                                ${product.badge ? `<span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-charcoal text-cream w-fit">${product.badge}</span>` : ''}
+                            </div>
+
+                            <!-- Wishlist Button -->
+                            <button onclick="event.stopPropagation(); toggleWishlist(${product.id})" 
+                                    class="absolute top-3 right-3 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/90 backdrop-blur-xs flex items-center justify-center shadow-xs hover:scale-110 transition-transform"
+                                    aria-label="Yêu thích">
+                                <i data-lucide="heart" class="w-4 h-4 ${isWishlisted ? 'fill-blush-dark text-blush-dark' : 'text-charcoal'}"></i>
+                            </button>
+
+                            <!-- Hover Quick View Button -->
+                            <div class="absolute inset-x-3 bottom-3 opacity-100 sm:opacity-0 sm:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                                <button onclick="event.stopPropagation(); openQuickView(${product.id})" 
+                                        class="w-full py-2.5 bg-white/95 backdrop-blur-sm text-charcoal text-xs font-semibold rounded-full shadow-md hover:bg-charcoal hover:text-cream transition-colors">
+                                    Chọn size / Xem nhanh
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-3.5 sm:p-4 flex-1 flex flex-col justify-between">
+                            <div>
+                                <!-- Color Dots -->
+                                <div class="flex items-center gap-1.5 mb-2">
+                                    ${product.colors.map(c => `<span title="${c.name}" class="w-3.5 h-3.5 rounded-full border border-beige-dark" style="background-color: ${c.hex}"></span>`).join('')}
+                                    <span class="text-[11px] text-charcoal-muted ml-1 truncate">${product.colors[0].name}</span>
+                                </div>
+                                <h3 onclick="openQuickView(${product.id})" class="font-medium text-xs sm:text-sm text-charcoal line-clamp-2 cursor-pointer hover:text-blush-dark transition-colors leading-snug">
+                                    ${product.name}
+                                </h3>
+                            </div>
+
+                            <div class="mt-3 flex items-baseline gap-2 flex-wrap">
+                                <span class="font-semibold text-sm sm:text-base text-charcoal">${formatVND(product.price)}</span>
+                                ${product.originalPrice ? `<span class="text-xs text-charcoal-muted line-through">${formatVND(product.originalPrice)}</span>` : ''}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            lucide.createIcons();
+        }
+
+        // ==================== FILTERS & SEARCH ====================
+        function setFilter(filter) {
+            activeFilter = filter;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === filter) {
+                    btn.className = 'filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-charcoal text-cream';
+                } else {
+                    btn.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all bg-white text-charcoal-light border border-beige hover:border-blush-dark';
+                }
+            });
+            renderProducts();
+        }
+
+        function setFilterAndScroll(filter) {
+            setFilter(filter);
+            document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function resetFilters() {
+            searchQuery = '';
+            document.getElementById('catalog-search').value = '';
+            document.getElementById('header-search-input').value = '';
+            setFilter('all');
+        }
+
+        function toggleSearchOverlay() {
+            const overlay = document.getElementById('search-overlay');
+            overlay.classList.toggle('hidden');
+            if (!overlay.classList.contains('hidden')) {
+                document.getElementById('header-search-input').focus();
+            }
+        }
+
+        // ==================== QUICK VIEW MODAL ====================
+        function openQuickView(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            qvProduct = product;
+            qvSelectedColor = product.colors[0].name;
+            qvSelectedSize = 37;
+            qvQuantity = 1;
+
+            const statusClass = product.status === 'available' ? 'bg-sage-light text-sage' : 'bg-blush-light text-charcoal';
+
+            document.getElementById('qv-content').innerHTML = `
+                <div class="bg-beige-light aspect-square md:aspect-auto md:h-full overflow-hidden">
+                    <img src="${product.image}" 
+                         alt="${product.name}" 
+                         onerror="this.src='https://placehold.co/600x750/F6E6E8/2B2523?text=${product.fallbackText}'"
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 sm:p-8 flex flex-col justify-between space-y-5">
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-2">
+                            <span class="px-3 py-1 rounded-full text-xs font-semibold ${statusClass}">${product.statusLabel}</span>
+                            ${product.badge ? `<span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-charcoal text-cream">${product.badge}</span>` : ''}
+                        </div>
+
+                        <div>
+                            <h3 class="font-serif text-2xl font-medium text-charcoal">${product.name}</h3>
+                            <div class="flex items-baseline gap-2.5 mt-2">
+                                <span class="text-xl font-bold text-charcoal">${formatVND(product.price)}</span>
+                                ${product.originalPrice ? `<span class="text-sm text-charcoal-muted line-through">${formatVND(product.originalPrice)}</span>` : ''}
+                            </div>
+                        </div>
+
+                        <!-- Color Selector -->
+                        <div>
+                            <p class="text-xs font-semibold text-charcoal mb-2">Màu sắc: <span id="qv-color-label" class="font-normal text-charcoal-light">${qvSelectedColor}</span></p>
+                            <div class="flex items-center gap-2">
+                                ${product.colors.map((c, idx) => `
+                                    <button onclick="selectQvColor('${c.name}', this)" 
+                                            class="qv-color-btn px-3 py-1.5 rounded-full text-xs border flex items-center gap-1.5 transition-all ${idx === 0 ? 'border-charcoal bg-cream font-medium' : 'border-beige hover:border-charcoal-muted'}">
+                                        <span class="w-3 h-3 rounded-full border border-beige-dark" style="background-color:${c.hex}"></span>
+                                        <span>${c.name}</span>
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+
+                        <!-- Size Selector -->
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <p class="text-xs font-semibold text-charcoal">Chọn size (EU)</p>
+                                <button onclick="openSizeModal()" class="text-xs text-blush-dark hover:underline flex items-center gap-1 font-medium">
+                                    <i data-lucide="ruler" class="w-3.5 h-3.5"></i> Hướng dẫn đo size
+                                </button>
+                            </div>
+                            <div class="grid grid-cols-5 gap-2">
+                                ${product.sizes.map(s => `
+                                    <button onclick="selectQvSize(${s}, this)" 
+                                            class="qv-size-btn py-2 rounded-xl text-xs sm:text-sm font-medium border transition-all ${s === qvSelectedSize ? 'bg-charcoal text-cream border-charcoal' : 'bg-white text-charcoal border-beige hover:border-charcoal'}">
+                                        ${s}
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+
+                        <!-- Quantity & Add to Cart -->
+                        <div class="flex items-center gap-3 pt-1">
+                            <div class="flex items-center border border-beige rounded-full bg-cream">
+                                <button onclick="changeQvQty(-1)" class="w-9 h-10 flex items-center justify-center text-charcoal hover:text-blush-dark">−</button>
+                                <span id="qv-qty" class="w-8 text-center text-sm font-semibold">1</span>
+                                <button onclick="changeQvQty(1)" class="w-9 h-10 flex items-center justify-center text-charcoal hover:text-blush-dark">+</button>
+                            </div>
+                            <button onclick="addFromQuickView()" class="flex-1 py-3 bg-charcoal text-cream rounded-full text-sm font-medium hover:bg-charcoal-light transition-colors shadow-soft">
+                                Thêm vào giỏ hàng
+                            </button>
+                        </div>
+
+                        <a href="https://m.me/" target="_blank" class="w-full py-2.5 bg-blush-light/70 text-charcoal rounded-full text-xs sm:text-sm font-medium hover:bg-blush transition-colors flex items-center justify-center gap-2">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Tư vấn ngay qua Messenger</span>
+                        </a>
+
+                        <!-- Description -->
+                        <div class="pt-3 border-t border-beige text-xs text-charcoal-light space-y-1.5 leading-relaxed">
+                            <p>${product.description}</p>
+                            <p class="text-charcoal-muted">• Cam kết ảnh tự chụp 100% tại Mira.shoes Hà Nội.</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            const modal = document.getElementById('quick-view-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quick-view-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function selectQvColor(colorName, btn) {
+            qvSelectedColor = colorName;
+            document.getElementById('qv-color-label').textContent = colorName;
+            document.querySelectorAll('.qv-color-btn').forEach(b => {
+                b.className = 'qv-color-btn px-3 py-1.5 rounded-full text-xs border flex items-center gap-1.5 transition-all border-beige hover:border-charcoal-muted';
+            });
+            btn.className = 'qv-color-btn px-3 py-1.5 rounded-full text-xs border flex items-center gap-1.5 transition-all border-charcoal bg-cream font-medium';
+        }
+
+        function selectQvSize(size, btn) {
+            qvSelectedSize = size;
+            document.querySelectorAll('.qv-size-btn').forEach(b => {
+                b.className = 'qv-size-btn py-2 rounded-xl text-xs sm:text-sm font-medium border transition-all bg-white text-charcoal border-beige hover:border-charcoal';
+            });
+            btn.className = 'qv-size-btn py-2 rounded-xl text-xs sm:text-sm font-medium border transition-all bg-charcoal text-cream border-charcoal';
+        }
+
+        function changeQvQty(delta) {
+            qvQuantity = Math.max(1, qvQuantity + delta);
+            document.getElementById('qv-qty').textContent = qvQuantity;
+        }
+
+        function addFromQuickView() {
+            if (!qvProduct) return;
+            addToCart(qvProduct, qvSelectedColor, qvSelectedSize, qvQuantity);
+            closeQuickView();
+            openCartDrawer();
+        }
+
+        // ==================== SMART SIZE CALCULATOR ====================
+        function openSizeModal() {
+            const modal = document.getElementById('size-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeSizeModal() {
+            const modal = document.getElementById('size-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function calculateShoeSize() {
+            const length = parseFloat(document.getElementById('foot-length-input').value);
+            const shape = document.getElementById('foot-shape-input').value;
+            const resultBox = document.getElementById('size-result');
+            const numEl = document.getElementById('size-result-number');
+            const adviceEl = document.getElementById('size-result-advice');
+
+            if (isNaN(length) || length < 20 || length > 27) {
+                showToast('Nàng nhập chiều dài bàn chân từ 20cm đến 27cm nhé!');
+                return;
+            }
+
+            let size = 35;
+            if (length <= 22.5) size = 35;
+            else if (length <= 23.0) size = 36;
+            else if (length <= 23.5) size = 37;
+            else if (length <= 24.0) size = 38;
+            else size = 39;
+
+            let advice = "Form giày Mira.shoes chuẩn size, nàng đi size này sẽ vừa vặn êm ái nhất.";
+            if (shape === 'wide') {
+                size = Math.min(39, size + 1);
+                advice = "Vì chân nàng hơi bè/mu dày, tụi mình tăng 1 size để mũi chân thoải mái không bị kích nhé!";
+            } else if (shape === 'slim') {
+                advice = "Chân nàng thon gọn nên chọn đúng size này, có thể thêm miếng lót gót mỏng nếu thích ôm sát.";
+            }
+
+            numEl.textContent = `Size ${size}`;
+            adviceEl.textContent = advice;
+            resultBox.classList.remove('hidden');
+        }
+
+        // ==================== CART LOGIC ====================
+        function addToCart(product, color, size, qty = 1) {
+            const existingIndex = cart.findIndex(item => item.id === product.id && item.color === color && item.size === size);
+            if (existingIndex > -1) {
+                cart[existingIndex].qty += qty;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price,
+                    image: product.image,
+                    fallbackText: product.fallbackText,
+                    statusLabel: product.statusLabel,
+                    color,
+                    size,
+                    qty
+                });
+            }
+            saveState();
+            renderCart();
+            showToast(`Đã thêm "${product.name}" (Size ${size}) vào giỏ!`);
+        }
+
+        function updateCartQty(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            saveState();
+            renderCart();
+        }
+
+        function removeCartItem(index) {
+            cart.splice(index, 1);
+            saveState();
+            renderCart();
+        }
+
+        function getCartTotals() {
+            const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            let discount = 0;
+            let shipping = subtotal > 0 ? SHIPPING_FEE : 0;
+
+            if (subtotal >= FREESHIP_THRESHOLD) {
+                shipping = 0;
+            }
+
+            if (activePromo === 'MIRA10') {
+                discount = Math.round(subtotal * 0.1);
+            } else if (activePromo === 'FREESHIP') {
+                shipping = 0;
+            }
+
+            const total = Math.max(0, subtotal - discount + shipping);
+            return { subtotal, discount, shipping, total };
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const footer = document.getElementById('cart-footer');
+            const { subtotal, discount, shipping, total } = getCartTotals();
+
+            // Freeship progress bar
+            const progress = Math.min(100, (subtotal / FREESHIP_THRESHOLD) * 100);
+            document.getElementById('freeship-bar').style.width = `${progress}%`;
+            const remaining = FREESHIP_THRESHOLD - subtotal;
+            if (remaining <= 0 || activePromo === 'FREESHIP') {
+                document.getElementById('freeship-text').innerHTML = `🎉 Chúc mừng nàng đã được <strong>Freeship toàn quốc</strong>!`;
+            } else {
+                document.getElementById('freeship-text').innerHTML = `Mua thêm <strong>${formatVND(remaining)}</strong> để được <strong>Freeship toàn quốc</strong> 🎀`;
+            }
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-14 space-y-3">
+                        <div class="w-16 h-16 mx-auto rounded-full bg-cream flex items-center justify-center text-charcoal-muted">
+                            <i data-lucide="shopping-bag" class="w-7 h-7"></i>
+                        </div>
+                        <p class="font-serif text-lg text-charcoal">Giỏ hàng đang trống</p>
+                        <p class="text-xs text-charcoal-muted">Nàng chọn thêm những đôi giày bệt xinh xắn nhé!</p>
+                        <button onclick="closeCartDrawer()" class="mt-2 px-6 py-2.5 bg-charcoal text-cream rounded-full text-xs font-medium">Khám phá ngay</button>
+                    </div>
+                `;
+                footer.classList.add('hidden');
+                lucide.createIcons();
+                return;
+            }
+
+            footer.classList.remove('hidden');
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="flex gap-3.5 p-3 rounded-2xl bg-cream/60 border border-beige">
+                    <img src="${item.image}" onerror="this.src='https://placehold.co/120x150/F6E6E8/2B2523?text=${item.fallbackText}'" alt="${item.name}" class="w-20 h-24 rounded-xl object-cover shrink-0 bg-beige-light">
+                    <div class="flex-1 min-w-0 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-start justify-between gap-2">
+                                <h4 class="text-xs sm:text-sm font-medium text-charcoal line-clamp-2">${item.name}</h4>
+                                <button onclick="removeCartItem(${idx})" class="text-charcoal-muted hover:text-red-500 p-0.5"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                            </div>
+                            <p class="text-[11px] text-charcoal-muted mt-1">${item.color} • Size ${item.size} • <span class="text-charcoal">${item.statusLabel}</span></p>
+                        </div>
+                        <div class="flex items-center justify-between mt-2">
+                            <span class="text-sm font-semibold text-charcoal">${formatVND(item.price)}</span>
+                            <div class="flex items-center border border-beige rounded-full bg-white">
+                                <button onclick="updateCartQty(${idx}, -1)" class="w-7 h-7 flex items-center justify-center text-xs hover:text-blush-dark">−</button>
+                                <span class="w-6 text-center text-xs font-semibold">${item.qty}</span>
+                                <button onclick="updateCartQty(${idx}, 1)" class="w-7 h-7 flex items-center justify-center text-xs hover:text-blush-dark">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // Update Totals
+            document.getElementById('cart-subtotal').textContent = formatVND(subtotal);
+            document.getElementById('cart-shipping').textContent = shipping === 0 ? 'Miễn phí' : formatVND(shipping);
+            document.getElementById('cart-total').textContent = formatVND(total);
+
+            const discountRow = document.getElementById('cart-discount-row');
+            if (discount > 0) {
+                discountRow.classList.remove('hidden');
+                discountRow.classList.add('flex');
+                document.getElementById('cart-discount').textContent = '-' + formatVND(discount);
+            } else {
+                discountRow.classList.add('hidden');
+                discountRow.classList.remove('flex');
+            }
+
+            lucide.createIcons();
+        }
+
+        function applyPromoCode() {
+            const code = document.getElementById('promo-input').value.trim().toUpperCase();
+            if (code === 'MIRA10' || code === 'FREESHIP') {
+                activePromo = code;
+                const tag = document.getElementById('active-promo-tag');
+                document.getElementById('active-promo-text').textContent = code === 'MIRA10' ? 'Đã áp mã MIRA10 (Giảm 10%)' : 'Đã áp mã FREESHIP (Miễn phí ship)';
+                tag.classList.remove('hidden');
+                tag.classList.add('flex');
+                document.getElementById('promo-input').value = '';
+                renderCart();
+                showToast(`Áp dụng mã ${code} thành công!`);
+            } else {
+                showToast('Mã không hợp lệ. Thử MIRA10 hoặc FREESHIP nhé!');
+            }
+        }
+
+        function removePromoCode() {
+            activePromo = null;
+            const tag = document.getElementById('active-promo-tag');
+            tag.classList.add('hidden');
+            tag.classList.remove('flex');
+            renderCart();
+        }
+
+        function openCartDrawer() {
+            renderCart();
+            document.getElementById('cart-drawer').classList.remove('hidden');
+        }
+        function closeCartDrawer() {
+            document.getElementById('cart-drawer').classList.add('hidden');
+        }
+
+        // ==================== WISHLIST LOGIC ====================
+        function toggleWishlist(productId) {
+            const idx = wishlist.indexOf(productId);
+            if (idx > -1) {
+                wishlist.splice(idx, 1);
+                showToast('Đã bỏ khỏi danh sách yêu thích');
+            } else {
+                wishlist.push(productId);
+                showToast('Đã thêm vào danh sách yêu thích 🎀');
+            }
+            saveState();
+            renderProducts();
+            renderWishlist();
+        }
+
+        function renderWishlist() {
+            const container = document.getElementById('wishlist-items-container');
+            const items = PRODUCTS.filter(p => wishlist.includes(p.id));
+
+            if (items.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-14 space-y-3">
+                        <div class="w-16 h-16 mx-auto rounded-full bg-blush-light/50 flex items-center justify-center text-blush-dark">
+                            <i data-lucide="heart" class="w-7 h-7"></i>
+                        </div>
+                        <p class="font-serif text-lg text-charcoal">Chưa có mẫu yêu thích</p>
+                        <p class="text-xs text-charcoal-muted">Bấm vào biểu tượng trái tim để lưu lại mẫu giày nàng mê nhé!</p>
+                    </div>
+                `;
+                lucide.createIcons();
+                return;
+            }
+
+            container.innerHTML = items.map(p => `
+                <div class="flex gap-3.5 p-3 rounded-2xl bg-cream/60 border border-beige">
+                    <img src="${p.image}" onerror="this.src='https://placehold.co/120x150/F6E6E8/2B2523?text=${p.fallbackText}'" alt="${p.name}" class="w-20 h-24 rounded-xl object-cover shrink-0">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-sm font-medium text-charcoal line-clamp-2">${p.name}</h4>
+                            <p class="text-sm font-semibold text-charcoal mt-1">${formatVND(p.price)}</p>
+                        </div>
+                        <div class="flex items-center gap-2 mt-2">
+                            <button onclick="closeWishlistDrawer(); openQuickView(${p.id})" class="flex-1 py-1.5 bg-charcoal text-cream rounded-full text-xs font-medium hover:bg-charcoal-light">Chọn size</button>
+                            <button onclick="toggleWishlist(${p.id})" class="p-1.5 text-charcoal-muted hover:text-red-500"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function openWishlistDrawer() {
+            renderWishlist();
+            document.getElementById('wishlist-drawer').classList.remove('hidden');
+        }
+        function closeWishlistDrawer() {
+            document.getElementById('wishlist-drawer').classList.add('hidden');
+        }
+
+        // ==================== CHECKOUT & COPY ORDER ====================
+        function openCheckoutModal() {
+            if (cart.length === 0) return;
+            closeCartDrawer();
+            const { total } = getCartTotals();
+            document.getElementById('checkout-summary-total').textContent = formatVND(total);
+            document.getElementById('checkout-form-view').classList.remove('hidden');
+            document.getElementById('checkout-success-view').classList.add('hidden');
+
+            const modal = document.getElementById('checkout-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCheckoutModal() {
+            const modal = document.getElementById('checkout-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitOrder(e) {
+            e.preventDefault();
+            const name = document.getElementById('cust-name').value.trim();
+            const phone = document.getElementById('cust-phone').value.trim();
+            const address = document.getElementById('cust-address').value.trim();
+            const note = document.getElementById('cust-note').value.trim();
+            const payment = document.querySelector('input[name="payment"]:checked').value;
+
+            const orderId = '#MIRA-' + Math.floor(1000 + Math.random() * 9000);
+            const { subtotal, discount, shipping, total } = getCartTotals();
+
+            const itemsSummaryText = cart.map(i => `- ${i.name} (${i.color}, Size ${i.size}) x${i.qty}: ${formatVND(i.price * i.qty)}`).join('\n');
+
+            lastOrderCopyText = `🎀 ĐƠN HÀNG MIRA.SHOES ${orderId}\n` +
+                `Khách hàng: ${name} - ${phone}\n` +
+                `Địa chỉ: ${address}\n` +
+                `Thanh toán: ${payment}\n` +
+                (note ? `Ghi chú: ${note}\n` : '') +
+                `---\nSản phẩm:\n${itemsSummaryText}\n` +
+                `---\nTổng cộng: ${formatVND(total)} (Ship: ${shipping === 0 ? 'Freeship' : formatVND(shipping)})`;
+
+            document.getElementById('receipt-order-id').textContent = orderId;
+            document.getElementById('receipt-details').innerHTML = `
+                <p><strong>Khách hàng:</strong> ${name} (${phone})</p>
+                <p><strong>Địa chỉ:</strong> ${address}</p>
+                <p><strong>Thanh toán:</strong> ${payment}</p>
+                <div class="pt-2 border-t border-beige space-y-1">
+                    ${cart.map(i => `<p>• ${i.name} (${i.color}, Size ${i.size}) × ${i.qty}</p>`).join('')}
+                </div>
+                <p class="pt-2 border-t border-beige text-charcoal font-bold text-sm">Tổng thanh toán: ${formatVND(total)}</p>
+            `;
+
+            document.getElementById('checkout-form-view').classList.add('hidden');
+            document.getElementById('checkout-success-view').classList.remove('hidden');
+
+            // Clear cart after order
+            cart = [];
+            activePromo = null;
+            saveState();
+            renderCart();
+            lucide.createIcons();
+        }
+
+        function copyOrderAndOpenMessenger() {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = lastOrderCopyText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showToast('Đã sao chép đơn hàng! Đang mở Messenger...');
+            setTimeout(() => {
+                window.open('https://m.me/', '_blank');
+            }, 700);
+        }
+
+        function finishOrderAndClose() {
+            closeCheckoutModal();
+            document.getElementById('checkout-form').reset();
+        }
+
+        // ==================== MOBILE MENU ====================
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu-drawer').classList.remove('hidden');
+        });
+        function closeMobileMenu() {
+            document.getElementById('mobile-menu-drawer').classList.add('hidden');
+        }
+
+        // ==================== EVENT LISTENERS & INIT ====================
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => setFilter(btn.dataset.filter));
+        });
+
+        document.getElementById('catalog-search').addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderProducts();
+        });
+
+        document.getElementById('header-search-input').addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            document.getElementById('catalog-search').value = searchQuery;
+            renderProducts();
+            if (searchQuery.trim().length > 0) {
+                document.getElementById('catalog').scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+
+        document.getElementById('catalog-sort').addEventListener('change', (e) => {
+            sortBy = e.target.value;
+            renderProducts();
+        });
+
+        // Back to top visibility
+        window.addEventListener('scroll', () => {
+            const btn = document.getElementById('back-to-top');
+            if (window.scrollY > 400) {
+                btn.classList.remove('hidden');
+                btn.classList.add('flex');
+            } else {
+                btn.classList.add('hidden');
+                btn.classList.remove('flex');
+            }
+        });
+
+        // Initial render
+        window.addEventListener('DOMContentLoaded', () => {
+            updateBadges();
+            renderProducts();
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
